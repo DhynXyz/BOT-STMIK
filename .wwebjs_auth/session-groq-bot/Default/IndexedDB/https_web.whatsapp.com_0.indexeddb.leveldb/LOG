@@ -1,0 +1,12 @@
+2026/03/06-07:39:42.254 7113 Creating DB /workspaces/BOT-STMIK/.wwebjs_auth/session-groq-bot/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/03/06-07:39:42.261 7113 Reusing MANIFEST /workspaces/BOT-STMIK/.wwebjs_auth/session-groq-bot/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/06-07:40:22.825 7113 Level-0 table #5: started
+2026/03/06-07:40:22.928 7113 Level-0 table #5: 1025088 bytes OK
+2026/03/06-07:40:22.931 7113 Delete type=0 #3
+2026/03/06-07:41:05.787 7115 Level-0 table #7: started
+2026/03/06-07:41:05.847 7115 Level-0 table #7: 1062688 bytes OK
+2026/03/06-07:41:05.853 7115 Delete type=0 #4
+2026/03/06-07:41:06.197 7113 Compacting 1@1 + 1@2 files
+2026/03/06-07:41:06.323 7113 Generated table #8@1: 23962 keys, 915737 bytes
+2026/03/06-07:41:06.323 7113 Compacted 1@1 + 1@2 files => 915737 bytes
+2026/03/06-07:41:06.324 7113 compacted to: files[ 0 0 1 0 0 0 0 ]
